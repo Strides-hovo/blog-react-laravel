@@ -1,0 +1,16 @@
+# Development Dockerfile для React приложения с Vite
+FROM node:24-alpine
+
+WORKDIR /app
+
+# Копируем package files
+COPY package.json ./
+
+# Устанавливаем зависимости
+RUN npm install
+
+# Expose порт для Vite dev server
+EXPOSE 5173
+
+# Запускаем Vite dev server
+CMD ["npm", "run", "dev"]

@@ -1,0 +1,50 @@
+# Git and version control
+.git
+.gitignore
+.gitattributes
+
+# Node modules and build
+node_modules
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+dist
+build
+
+# IDE and editors
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+docker-compose.override.yml
+Dockerfile
+.dockerignore
+
+# Testing
+tests
+phpunit.xml
+coverage
+.nyc_output
+
+# Logs
+logs
+*.log
+storage/logs
+
+# Environment files for development only
+.env.example
+.env.testing
+
+# Frontend (React)
+web/node_modules
+web/build
+web/coverage
+
+# PHP
+vendor/.cache
+vendor/bin
